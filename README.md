@@ -1,3 +1,5 @@
+> **Pro Drive fork:** adds `.claude/skills/pro-drive-documentation` for branded SOPs and end-user guides. Upstream second-brain / media skills unchanged.
+
 # Claude Code Second Brain Skills
 
 A collection of custom skills that turn Claude Code into a second brain for knowledge work. These skills demonstrate progressive disclosure of context - there's no magic, just structured knowledge that makes Claude hyper-capable for specific tasks.
@@ -478,3 +480,4 @@ See `brands/dynamous/` for a complete example of a configured brand.
 ---
 
 *These skills demonstrate that extending Claude Code is straightforward - it's just well-organized context that makes the agent an expert in your specific workflows.*
+

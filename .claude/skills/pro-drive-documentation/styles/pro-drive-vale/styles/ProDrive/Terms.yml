@@ -1,0 +1,13 @@
+extends: substitution
+message: "Prefer '%s' over '%s' for Pro Drive docs."
+level: warning
+ignorecase: true
+swap:
+  ProDrive: Pro Drive
+  prodrive IT: Pro Drive IT
+  Office 365: Microsoft 365
+  Azure AD: Microsoft Entra ID
+  leverage: use
+  seamless: straightforward
+  best-in-class: strong
+  unhackable: phishing-resistant

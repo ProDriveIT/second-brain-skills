@@ -1,0 +1,10 @@
+extends: existence
+message: "Avoid filler '%s' in Pro Drive documentation."
+level: suggestion
+ignorecase: true
+tokens:
+  - synergy
+  - delightful
+  - cutting-edge
+  - next-generation
+  - utilize
